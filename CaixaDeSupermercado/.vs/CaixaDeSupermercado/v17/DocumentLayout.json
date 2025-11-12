@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|c:\\users\\thoor\\desktop\\trabalhopoo\\caixadesupermercado\\caixadesupermercado\\telaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|solutionrelative:caixadesupermercado\\telaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\caixadesupermercado\\telaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|solutionrelative:caixadesupermercado\\telaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\caixadesupermercado\\telaprodutos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|solutionrelative:caixadesupermercado\\telaprodutos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\caixadesupermercado\\modelos\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|solutionrelative:caixadesupermercado\\modelos\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\caixadesupermercado\\telaprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|solutionrelative:caixadesupermercado\\telaprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\caixadesupermercado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|solutionrelative:caixadesupermercado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\caixadesupermercado\\telaprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|solutionrelative:caixadesupermercado\\telaprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\caixadesupermercado\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{43588580-37AE-45CC-A03B-12CEF83162EA}|CaixaDeSupermercado\\CaixaDeSupermercado.csproj|solutionrelative:caixadesupermercado\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TelaProdutos.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaProdutos.Designer.cs",
+              "RelativeDocumentMoniker": "CaixaDeSupermercado\\TelaProdutos.Designer.cs",
+              "ToolTip": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaProdutos.Designer.cs",
+              "RelativeToolTip": "CaixaDeSupermercado\\TelaProdutos.Designer.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAowLQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T17:04:44.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TelaProdutos.cs",
+              "DocumentMoniker": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaProdutos.cs",
+              "RelativeDocumentMoniker": "CaixaDeSupermercado\\TelaProdutos.cs",
+              "ToolTip": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaProdutos.cs",
+              "RelativeToolTip": "CaixaDeSupermercado\\TelaProdutos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:34:33.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\Modelos\\Produto.cs",
+              "RelativeDocumentMoniker": "CaixaDeSupermercado\\Modelos\\Produto.cs",
+              "ToolTip": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\Modelos\\Produto.cs",
+              "RelativeToolTip": "CaixaDeSupermercado\\Modelos\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:30:22.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\Program.cs",
+              "RelativeDocumentMoniker": "CaixaDeSupermercado\\Program.cs",
+              "ToolTip": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\Program.cs",
+              "RelativeToolTip": "CaixaDeSupermercado\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:17:12.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TelaPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaPrincipal.cs",
+              "RelativeDocumentMoniker": "CaixaDeSupermercado\\TelaPrincipal.cs",
+              "ToolTip": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaPrincipal.cs",
+              "RelativeToolTip": "CaixaDeSupermercado\\TelaPrincipal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:15:59.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TelaProdutos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaProdutos.cs",
+              "RelativeDocumentMoniker": "CaixaDeSupermercado\\TelaProdutos.cs",
+              "ToolTip": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaProdutos.cs [Design]",
+              "RelativeToolTip": "CaixaDeSupermercado\\TelaProdutos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:14:21.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TelaPrincipal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaPrincipal.cs",
+              "RelativeDocumentMoniker": "CaixaDeSupermercado\\TelaPrincipal.cs",
+              "ToolTip": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\TelaPrincipal.cs [Design]",
+              "RelativeToolTip": "CaixaDeSupermercado\\TelaPrincipal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:13:53.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\Form1.cs",
+              "RelativeDocumentMoniker": "CaixaDeSupermercado\\Form1.cs",
+              "ToolTip": "C:\\Users\\Thoor\\Desktop\\trabalhoPoo\\CaixaDeSupermercado\\CaixaDeSupermercado\\Form1.cs [Design]",
+              "RelativeToolTip": "CaixaDeSupermercado\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:13:19.177Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
